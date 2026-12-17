@@ -1,0 +1,7 @@
+# Página de erro personalizada
+ErrorDocument 404 /404.html
+
+# Redirecionamento permanente de www para o domínio principal
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.nexowebstudio\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://nexowebstudio.com.br/$1 [R=301,L]
