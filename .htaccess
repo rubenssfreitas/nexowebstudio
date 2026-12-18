@@ -1,7 +1,10 @@
 # Página de erro personalizada
 ErrorDocument 404 /404.html
 
-# Redirecionamento permanente de www para o domínio principal
+# Redirecionamento permanente do link antigo do currículo
 RewriteEngine On
+RewriteRule ^curriculo\.html$ /cv.html [R=301,L]
+
+# Redirecionamento permanente de www para o domínio principal
 RewriteCond %{HTTP_HOST} ^www\.nexowebstudio\.com\.br$ [NC]
 RewriteRule ^(.*)$ https://nexowebstudio.com.br/$1 [R=301,L]
