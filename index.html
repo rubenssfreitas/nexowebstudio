@@ -338,7 +338,20 @@
       }
       .about-panel { padding: 28px; }
     }
-  /* Cards de nichos */
+  /* Marquee abaixo do hero */
+    .nexo-marquee { background: #0d0d0d; color: #fff; overflow: hidden; border-top: 3px solid var(--nexo-red); border-bottom: 1px solid rgba(255,255,255,.12); padding: 1rem 0; }
+    .nexo-marquee-track { display: flex; width: max-content; animation: nexo-marquee-scroll 28s linear infinite; will-change: transform; }
+    .nexo-marquee-group { display: flex; align-items: center; flex-shrink: 0; }
+    .nexo-marquee-item { font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: clamp(.95rem, 2vw, 1.25rem); white-space: nowrap; padding: 0 1.25rem; }
+    .nexo-marquee-sep { color: var(--nexo-red); font-size: 1rem; }
+    @keyframes nexo-marquee-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { .nexo-marquee-track { animation: none; } }
+
+    /* Título dos nichos em largura total, alinhado à esquerda sobre toda a grade */
+    #nichos .row.mb-5 { justify-content: flex-start; text-align: left; }
+    #nichos .row.mb-5 > [class*="col-"] { width: 100% !important; max-width: 100%; flex: 0 0 100%; }
+
+    /* Cards de nichos */
     #nichos .row { justify-content: center; }
     #nichos .service-card {
       background: #fafafa;
@@ -430,7 +443,16 @@
 </header>
 
 <!-- SERVIÇOS -->
-<section id="servicos">
+<div class="nexo-marquee">
+    <div class="nexo-marquee-track">
+      <div class="nexo-marquee-group"><span class="nexo-marquee-item">Sites que vendem</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Landing pages</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Mídia paga</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Criativo e conteúdo</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Automotivo</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Restaurantes</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Imobiliárias</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Clínicas</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Beleza</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span><span class="nexo-marquee-item">Empresas locais</span><span class="nexo-marquee-sep" aria-hidden="true">✦</span></div>
+      <div class="nexo-marquee-group" aria-hidden="true"><span class="nexo-marquee-item">Sites que vendem</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Landing pages</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Mídia paga</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Criativo e conteúdo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Automotivo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Restaurantes</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Imobiliárias</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Clínicas</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Beleza</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Empresas locais</span><span class="nexo-marquee-sep">✦</span></div>
+      <div class="nexo-marquee-group" aria-hidden="true"><span class="nexo-marquee-item">Sites que vendem</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Landing pages</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Mídia paga</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Criativo e conteúdo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Automotivo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Restaurantes</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Imobiliárias</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Clínicas</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Beleza</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Empresas locais</span><span class="nexo-marquee-sep">✦</span></div>
+      <div class="nexo-marquee-group" aria-hidden="true"><span class="nexo-marquee-item">Sites que vendem</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Landing pages</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Mídia paga</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Criativo e conteúdo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Automotivo</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Restaurantes</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Imobiliárias</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Clínicas</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Beleza</span><span class="nexo-marquee-sep">✦</span><span class="nexo-marquee-item">Empresas locais</span><span class="nexo-marquee-sep">✦</span></div>
+    </div>
+  </div>
+
+  <section id="servicos">
   <div class="container">
     <div class="eyebrow mb-3">O QUE FAZEMOS</div>
     <div class="row mb-5">
